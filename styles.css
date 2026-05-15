@@ -17,6 +17,10 @@ body {
   text-align: center;
 }
 
+h1 {
+  color: #105ff1;
+}
+
 button {
   background: #6c63ff;
   color: white;
